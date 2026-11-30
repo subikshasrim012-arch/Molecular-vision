@@ -1,2 +1,3 @@
 streamlit 
 py3Dmol
+rdkit
